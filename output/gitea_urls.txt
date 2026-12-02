@@ -15,6 +15,7 @@ https://gitea.com/woolster2020/vc/raw/branch/main/output/.proxy-14.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/.proxy-15.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/.proxy-16.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/.proxy-17.txt
+https://gitea.com/woolster2020/vc/raw/branch/main/output/.proxy-18.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/AutoVPN.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/Config-Collector.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/Mineral-1.txt
@@ -45,7 +46,6 @@ https://gitea.com/woolster2020/vc/raw/branch/main/output/Mineral-25.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/Mineral-26.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/Mineral-27.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/Mineral-28.txt
-https://gitea.com/woolster2020/vc/raw/branch/main/output/Mineral-29.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/OpenRay_DE.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/OpenRay_NL.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/OpenRay_SG.txt
@@ -67,7 +67,10 @@ https://gitea.com/woolster2020/vc/raw/branch/main/output/Proxy-List_trojan-1.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/Proxy-List_trojan-2.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/Proxy-List_trojan-3.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/V2RayCFGDumper.txt
-https://gitea.com/woolster2020/vc/raw/branch/main/output/daily_free_vpn.txt
+https://gitea.com/woolster2020/vc/raw/branch/main/output/daily_free_vpn-1.txt
+https://gitea.com/woolster2020/vc/raw/branch/main/output/daily_free_vpn-2.txt
+https://gitea.com/woolster2020/vc/raw/branch/main/output/daily_free_vpn-3.txt
+https://gitea.com/woolster2020/vc/raw/branch/main/output/daily_free_vpn-4.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/openproxylist.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/telegram-v2ray-configs-collector.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/v2ray-configs-1.txt
@@ -87,8 +90,5 @@ https://gitea.com/woolster2020/vc/raw/branch/main/output/vpn-configs-for-russia_
 https://gitea.com/woolster2020/vc/raw/branch/main/output/vpn-configs-for-russia_black_vless-2.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/vpn-configs-for-russia_black_vless-3.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/vpn-configs-for-russia_black_vless-4.txt
-https://gitea.com/woolster2020/vc/raw/branch/main/output/vpn-configs-for-russia_black_vless-5.txt
-https://gitea.com/woolster2020/vc/raw/branch/main/output/vpn-configs-for-russia_black_vless-6.txt
-https://gitea.com/woolster2020/vc/raw/branch/main/output/vpn-configs-for-russia_black_vless-7.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/vpn-configs-for-russia_black_vless_mobile.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/xray-config-toolkit.txt
