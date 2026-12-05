@@ -14,6 +14,7 @@ https://codeberg.org/woolster2020/vc/raw/branch/main/output/.proxy-13.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/.proxy-14.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/.proxy-15.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/.proxy-16.txt
+https://codeberg.org/woolster2020/vc/raw/branch/main/output/.proxy-17.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/AutoVPN.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/Config-Collector.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/Mineral-1.txt
@@ -44,7 +45,6 @@ https://codeberg.org/woolster2020/vc/raw/branch/main/output/Mineral-25.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/Mineral-26.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/Mineral-27.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/Mineral-28.txt
-https://codeberg.org/woolster2020/vc/raw/branch/main/output/Mineral-29.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/OpenRay_DE.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/OpenRay_NL.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/OpenRay_SG.txt
@@ -60,6 +60,7 @@ https://codeberg.org/woolster2020/vc/raw/branch/main/output/OpenRay_all-8.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/OpenRay_all-9.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/OpenRay_all-10.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/OpenRay_all-11.txt
+https://codeberg.org/woolster2020/vc/raw/branch/main/output/OpenRay_all-12.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/Proxy-List_hysteria2.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/Proxy-List_trojan-1.txt
 https://codeberg.org/woolster2020/vc/raw/branch/main/output/Proxy-List_trojan-2.txt
