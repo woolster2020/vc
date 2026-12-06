@@ -184,6 +184,7 @@ hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@5.35.89.180:443?sni=5-35-89-180
 hysteria2://fbc6b9d3-92fe-4937-9e73-5a9a75263a9c@152.234.218.196:443?sni=media.embrofree.org#@V2ray_Collector
 hysteria2://lvu_3390f238bef4e3058ac47c87473755cf_07cd5acf7265adf5c1210040ca46facf%3Anp2.1.HJjJucZ0-OZZUq5Njkl48v1gYx7ol9rXjxYXZUxrQdM@n42.neproxy.net:15443?security=tls&alpn=h3&insecure=0&sni=n9.neproxy.net#@V2ray_Collector
 hysteria2://lvu_3390f238bef4e3058ac47c87473755cf_07cd5acf7265adf5c1210040ca46facf%3Anp2.1.HJjJucZ0-OZZUq5Njkl48v1gYx7ol9rXjxYXZUxrQdM@n42.neproxy.net:9443?security=tls&alpn=h3&insecure=0&sni=n34.neproxy.net#@OutlineReleasedKey
+hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444?sni=vps.wannian.fun#@V2ray_Collector
 hysteria2://vpNJey@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram%40vpnjey#@meliproxyy
 socks5://123456:123456@47.242.0.78:1080/#30%F0%9F%AA%90%40oneclickvpnkeys
 socks5://123456:123456@47.242.3.62:1080/#31%F0%9F%AA%90%40oneclickvpnkeys
@@ -497,4 +498,3 @@ trojan://1sUm9iYpsjLCOC9THsL9cg@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D
 trojan://1sbtkLK7F3@195.22.157.104:37085?path=%2Fmoshali2plus&security=tls&alpn=http%2F1.1&host=joon.arshiacomplus.dpdns.org&fp=chrome&type=httpupgrade&sni=joon.arshiacomplus.dpdns.org#United%20Kingdom%20QuickHost%20UK
 trojan://1vkFHbQX_gN1U8V8jVc@172.64.150.28:443?security=tls&sni=mhpanel.kigaping.com&type=ws&host=mhpanel.kigaping.com&path=%2Ftrojan-ws&fp=edge#@V2ray_Collector
 trojan://21e5535e-4783-4a80-a735-24a1162d315c@104.21.28.26:443/?type=tcp&security=tls&sni=xxscdF56.999182.xYZ#%F0%9F%8F%81RELAY-104.21.28.26-0208
-trojan://22367c45-f6c4-4ca8-1d52-d9787d7bbe91@time.is:8443/?type=ws&path=%2Fproxyip%3Dtw.ttzxw.cf%3A443&security=tls&sni=cm3-bpg.filegear-sg.me#%F0%9F%8F%81RELAY-104.26.13.54-1507
