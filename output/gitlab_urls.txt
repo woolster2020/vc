@@ -15,6 +15,7 @@ https://gitlab.com/woolster2020/vc/-/raw/main/output/.proxy-14.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/.proxy-15.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/.proxy-16.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/.proxy-17.txt
+https://gitlab.com/woolster2020/vc/-/raw/main/output/.proxy-18.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/AutoVPN.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/Config-Collector.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/Mineral-1.txt
@@ -45,7 +46,6 @@ https://gitlab.com/woolster2020/vc/-/raw/main/output/Mineral-25.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/Mineral-26.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/Mineral-27.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/Mineral-28.txt
-https://gitlab.com/woolster2020/vc/-/raw/main/output/Mineral-29.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/OpenRay_DE.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/OpenRay_NL.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/OpenRay_SG.txt
@@ -62,7 +62,8 @@ https://gitlab.com/woolster2020/vc/-/raw/main/output/OpenRay_all-9.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/OpenRay_all-10.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/OpenRay_all-11.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/OpenRay_all-12.txt
-https://gitlab.com/woolster2020/vc/-/raw/main/output/Proxy-List_hysteria2.txt
+https://gitlab.com/woolster2020/vc/-/raw/main/output/Proxy-List_hysteria2-1.txt
+https://gitlab.com/woolster2020/vc/-/raw/main/output/Proxy-List_hysteria2-2.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/Proxy-List_trojan-1.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/Proxy-List_trojan-2.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/Proxy-List_trojan-3.txt
@@ -86,5 +87,6 @@ https://gitlab.com/woolster2020/vc/-/raw/main/output/vpn-configs-for-russia_blac
 https://gitlab.com/woolster2020/vc/-/raw/main/output/vpn-configs-for-russia_black_vless-1.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/vpn-configs-for-russia_black_vless-2.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/vpn-configs-for-russia_black_vless-3.txt
+https://gitlab.com/woolster2020/vc/-/raw/main/output/vpn-configs-for-russia_black_vless-4.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/vpn-configs-for-russia_black_vless_mobile.txt
 https://gitlab.com/woolster2020/vc/-/raw/main/output/xray-config-toolkit.txt
