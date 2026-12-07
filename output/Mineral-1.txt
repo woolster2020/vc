@@ -90,6 +90,7 @@ hysteria2://917f4b0a-8b3b-404c-aa60-b47e83a33e8f@150.241.74.160:30443?sni=tll.ni
 hysteria2://92bd8c68-6434-11ee-b644-f23c91cfbbc9@88f7008b-tmm5c0-tonrqx-1khwf.nw4.hyhuawei.com:443?insecure=1&sni=88f7008b-tmm5c0-tonrqx-1khwf.nw4.hyhuawei.com#@OutlineReleasedKey
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@ch.alderfield.apruxdomain.xyz:443?sni=ch.alderfield.apruxdomain.xyz&security=tls#@V2ray_Collector
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=fi.alderfield.apruxdomain.xyz#@V2ray_Collector
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?sni=pl.alderfield.apruxdomain.xyz&security=tls#@OutlineReleasedKey
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=se-reserv.alderfield.apruxdomain.xyz#@OutlineReleasedKey
 hysteria2://9a9f167d-b461-466f-be50-f0ffd598a6f8@87.121.112.83:443?insecure=1&sni=bulghys.live#@V2ray_Collector
 hysteria2://9a9f167d-b461-466f-be50-f0ffd598a6f8@87.121.112.83:443?sni=bulghys.live#@V2ray_Collector
@@ -143,6 +144,7 @@ hysteria2://c0742f77-5495-43bf-b007-88d368774d7c@88.119.176.49:443?sni=litual3.h
 hysteria2://c11ff50c-f582-11ee-94df-f23c9164ca5d@112.120.123.140:443?sni=11158b9a-tmm5c0-u3xqxa-1q91p.nw4.hyhuawei.com#@V2ray_Collector
 hysteria2://c8aa4ba6a243ddfdeb67515aa849624b@www.ddsos.cc:7788?insecure=1&sni=www.ddsos.cc#@V2ray_Collector
 hysteria2://ca60984f-b1f0-4073-bd33-4c75168f749a@45.137.201.211:443?sni=wwe.fantoff.online#@OutlineReleasedKey
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@ex.physics.rest:443?alpn=h3&fp=firefox&sni=ex.physics.rest#@V2ray_Collector
 hysteria2://d088405a-7e24-48c7-851d-5a4b48aa9e2e@asb.arlozhang.qzz.io:34473?insecure=1&sni=asb.arlozhang.qzz.io#@V2ray_Collector
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443/?insecure=1&sni=promo.betust.net#@V2ray_Collector
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443/?sni=promo.betust.net#@V2ray_Collector
@@ -371,7 +373,7 @@ trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.155.54:443?security=tls&insecu
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.155.54:443?security=tls&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=learn.nextjobopportunityandclaimyouridealrole.com#%F0%9F%8C%90%20Freenetvt
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.155.54:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=learn.nextjobopportunityandclaimyouridealrole.com#%F0%9F%8C%90%20Freenetvt
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.155.59:443?security=tls&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=api.nextjobopportunityandclaimyouridealrole.com#%F0%9F%8C%90%20Freenetvt
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.155.59:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=api.nextjobopportunityandclaimyouridealrole.com#canfingV2rayNG-51
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.155.59:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=api.nextjobopportunityandclaimyouridealrole.com#canfingV2rayNG-74
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.156.159:443?security=tls&insecure=0&headerType=&fp=chrome&type=tcp&allowInsecure=0&sni=resources.healthcarejobshubenhancemedicalprofessionalskillstoday.com#%F0%9F%8C%90%20Freenetvt
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.156.159:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=resources.healthcarejobshubenhancemedicalprofessionalskillstoday.com#%F0%9F%87%BA%F0%9F%87%B8%20Freenetvt
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.156.159:443?sni=resources.healthcarejobshubenhancemedicalprofessionalskillstoday.com#%D8%AA%D9%87%DB%8C%D9%87%20%D8%AA%D9%85%D8%A7%D9%85%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%D9%86%DA%AF%20%D9%87%D8%A7%20%D8%B1%D8%A7%D8%8C%20%F0%9D%91%AD%F0%9D%92%93%F0%9D%92%86%F0%9D%92%86%F0%9D%92%8F%F0%9D%92%86%F0%9D%92%95%F0%9D%92%97%F0%9D%92%95%F0%9F%91%89%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%20%7C%20%F0%9F%8C%90%20%7C%2059ms%20%7C%20TROJAN%20(2
@@ -496,5 +498,3 @@ trojan://22367c45-f6c4-4ca8-8d52-d9787d7bbe91@cmcc.877774.xyz:443/?type=ws&path=
 trojan://22367c45-f6c4-4ca8-8d52-d9787d7bbe91@ct.090227.xyz:443/?type=ws&host=cm2-bpg.filegear-sg.me&path=%2Fproxyip%3D210.61.97.241%3A81&security=tls&sni=cm2-bpg.filegear-sg.me&allowInsecure=1#%F0%9F%8E%A728%40oneclickvpnkeys
 trojan://22367c45-f6c4-4ca8-8d52-d9787d7bbe91@ct.877774.xyz:443/?type=ws&path=%2Fproxyip%3D210.61.97.241%3A81&security=tls&sni=cm3-bpg.filegear-sg.me#%F0%9F%8F%81RELAY-172.64.229.174-0586
 trojan://22367c45-f6c4-4ca8-8d52-d9787d7bbe91@mfa.gov.ua:2096/?type=ws&path=%2Fproxyip%3D210.61.97.241%3A81&security=tls&sni=cm3-bpg.filegear-sg.me#%F0%9F%8F%81RELAY-172.64.149.209-0587
-trojan://223c2f69-6b95-4555-9f68-14b14d72b7ea@220.130.58.136:35501/?type=tcp&security=tls&sni=green2.cdntencentmusic.com#%F0%9F%87%B9%F0%9F%87%BCTW-220.130.58.136-0428
-trojan://2274c52572e721086f8bd8f88984643c@153.121.65.107:3169/?type=tcp&security=tls&sni=www.nintendogames.net#%F0%9F%87%AF%F0%9F%87%B5JP-153.121.65.107-1165
