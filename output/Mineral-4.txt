@@ -35,6 +35,7 @@ trojan://Trevely@173.245.59.110:443/?type=tcp&security=tls&sni=trojan.trevely.us
 trojan://Trojan-Hqv2rayNG@151.101.130.219:443/?type=ws&host=dontskii.hqv2rayng.xyz&path=%2F&security=tls&sni=speedtest.net#%40Hope_Net-join-us-on-Telegram
 trojan://Trojan-Hqv2rayNG@151.101.66.219:443/?type=ws&host=dontskii.hqv2rayng.xyz&security=tls&sni=speedtest.net#%40Hope_Net-join-us-on-Telegram
 trojan://UX82473651@185.14.47.138:443/?type=tcp&security=tls&sni=peaceful-lamprey.otter826.click&allowInsecure=1#@V2ray_Collector
+trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#@V2ray_Collector
 trojan://UX82473651@45.135.228.80:443?allowInsecure=1&sni=faithful-lemming.otter826.click&type=tcp#@OutlineReleasedKey
 trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click#@V2ray_Collector
 trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#@OutlineReleasedKey
@@ -497,4 +498,3 @@ trojan://blue2024@104.25.53.167:443/?type=ws&host=hb.lii2010.us.kg&path=%2F%3Fed
 trojan://blue2024@104.25.80.32:443/?type=tcp&security=tls&sni=hb.lii2010.us.kg&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
 trojan://blue2024@104.25.94.47:443/?type=tcp&security=tls&sni=hb.lii2010.us.kg#%40Hope_Net-join-us-on-Telegram
 trojan://blue2024@104.26.14.203:443/?type=tcp&security=tls&sni=hb.lii2010.us.kg#%40Hope_Net-join-us-on-Telegram
-trojan://blue2024@104.26.6.112:443/?type=tcp&security=tls&sni=tb.promote.icu#%40Hope_Net-join-us-on-Telegram
