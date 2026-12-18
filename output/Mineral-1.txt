@@ -30,7 +30,6 @@ hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.
 hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:443?sni=fr3.umarketvpn.pro&fp=firefox#@V2ray_Collector
 hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@fr3.umarketvpn.pro:443?sni=fr3.umarketvpn.pro&fp=firefox#@V2ray_Collector
 hysteria2://23c82941-70f4-4381-90db-bd28e9a902e9@201.8.71.59:443/?sni=steel7.hadsvpn.com#@OutlineReleasedKey
-hysteria2://23c82941-70f4-4381-90db-bd28e9a902e9@201.8.71.59:443?sni=steel7.hadsvpn.com#@V2ray_Collector
 hysteria2://23c82941-70f4-4381-90db-bd28e9a902e9@steel7.hadsvpn.com:443#@OutlineReleasedKey
 hysteria2://2c11e026-9a44-47f4-9232-712c7a5288ce@179.254.186.152:8443?security=tls&obfs=salamander&obfs-password=QDubtywIPbBBrO05cbzysuqjcsQf66JE&insecure=0&sni=portal-702s5.tokmods.top#@meliproxyy
 hysteria2://307ee0e53ea04dfd86a7f2f9fcd53844@s5.libertyrunet.store:443?sni=s5.libertyrunet.store&security=tls#@V2ray_Collector
@@ -362,6 +361,7 @@ trojan://2f1f7fbf-f37d-4275-c014-298a83f4e5a8@104.17.148.22:80/?type=httpupgrade
 trojan://2f1f7fbf-f37d-4275-c014-298a83f4e5a8@www.speedtest.net:80/?type=tcp&security=tls
 trojan://2fec7227-9abe-46f2-af18-78302b836c45@104.21.30.167:443/?type=tcp&security=tls&sni=3y.2032.pp.ua#%F0%9F%8F%81RELAY-104.21.30.167-4697
 trojan://2oFzZY6eaJ@Ippppp-286262626---------------101010101.kafsh-topakin.ir:48835?security=reality&pbk=-Cx9fNgQnh6qcukIl2dC7Spxk5dNt1JLDPd3FBhL6jk&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&sni=cf-pages.coingecko.com&sid=c850da90#filembad-94
+trojan://2oFzZY6eaJ@Ippppp-286262626---------------101010101.kafsh-topakin.ir:48835?security=reality&pbk=-Cx9fNgQnh6qcukIl2dC7Spxk5dNt1JLDPd3FBhL6jk&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&sni=cf-pages.coingecko.com&sid=c850da90#canfingV2rayNG-132
 trojan://3208e968-b862-4e2e-ad90-2b49e7ce7afb@37.252.5.75:443/?type=tcp&security=tls&sni=joss.gpj1.web.id#%F0%9F%87%AA%F0%9F%87%AAEE-37.252.5.75-1203
 trojan://34a83286-ba4e-4f0a-ac08-77a95469eeaf@172.66.44.101:443/?type=ws&host=pardazesh18.pages.dev&security=tls&sni=pardazesh18.pages.dev#%40Hope_Net-join-us-on-Telegram
 trojan://34c52684-3aee-456d-8e21-fe16d0277e5a@bestcdn1.868863.xyz:2053/?type=ws&path=%2Fagraeabtegrrh&security=tls&sni=17654164551316.796812.xyz#%F0%9F%8F%81RELAY-162.159.36.5-2867
