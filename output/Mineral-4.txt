@@ -1,3 +1,4 @@
+trojan://SSorg@160.79.105.80:2087/?type=tcp&security=tls&sni=ssjj.esslh.filegear-sg.me&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
 trojan://SSorg@172.67.157.40:2096/?type=tcp&security=tls&sni=ssjj.esslh.filegear-sg.me&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
 trojan://SSorg@172.67.198.184:443/?type=tcp&security=tls&sni=ssjj.esslh.filegear-sg.me&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
 trojan://SSorg@172.67.222.51:2053/?type=tcp&security=tls&sni=ssjj.esslh.filegear-sg.me&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
@@ -44,6 +45,7 @@ trojan://UX82473651@85.234.79.159:443?security=tls&insecure=0&headerType=none&ty
 trojan://UX82473651@glad-mallard.otter826.click:443?allowInsecure=1&sni=glad-mallard.otter826.click&type=tcp#@V2ray_Collector
 trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#@OutlineReleasedKey
 trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1&mux=1&security=tls&sni=logical-kodiak.otter826.click#@V2ray_Collector
+trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1&sni=logical-kodiak.otter826.click&type=tcp#@V2ray_Collector
 trojan://UX82473651@logical-kodiak.otter826.click:443?mux=1&allowInsecure=1&sni=logical-kodiak.otter826.click#@OutlineReleasedKey
 trojan://UX82473651@logical-kodiak.otter826.click:443?type=tcp#@V2ray_Collector
 trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click#@OutlineReleasedKey
@@ -496,5 +498,3 @@ trojan://blue2024@104.25.232.199:443/?type=tcp&security=tls&sni=ta.promote.icu&a
 trojan://blue2024@104.25.253.24:443/?type=tcp&security=tls&sni=hb.lii2010.us.kg&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
 trojan://blue2024@104.25.53.167:443/?type=ws&host=hb.lii2010.us.kg&path=%2F%3Fed%3D2560&security=tls&sni=hb.lii2010.us.kg&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
 trojan://blue2024@104.25.80.32:443/?type=tcp&security=tls&sni=hb.lii2010.us.kg&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
-trojan://blue2024@104.25.94.47:443/?type=tcp&security=tls&sni=hb.lii2010.us.kg#%40Hope_Net-join-us-on-Telegram
-trojan://blue2024@104.26.14.203:443/?type=tcp&security=tls&sni=hb.lii2010.us.kg#%40Hope_Net-join-us-on-Telegram
