@@ -1,3 +1,5 @@
+trojan://ttfang@45.40.144.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%F0%9F%87%BA%F0%9F%87%B8US-45.40.144.216-0594
+trojan://ttfang@45.40.145.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%F0%9F%87%BA%F0%9F%87%B8US-45.40.145.194-0594
 trojan://ttfang@45.40.145.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%F0%9F%87%BA%F0%9F%87%B8US-45.40.145.216-0595
 trojan://ttfang@45.40.146.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%F0%9F%87%BA%F0%9F%87%B8US-45.40.146.194-0595
 trojan://ttfang@45.40.146.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%F0%9F%87%BA%F0%9F%87%B8US-45.40.146.216-0596
@@ -496,5 +498,3 @@ vless://06bcd513-ef0b-4c0c-a03b-e25fcda66fe2@45.195.137.5:8443/?type=tcp&encrypt
 vless://06bcd513-ef0b-4c0c-a03b-e25fcda66fe2@bypass.ch-gt-02.com:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=storage.yandex.net&fp=firefox&security=reality&pbk=IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY&sid=40ce08cf20c67003#%40nekopingbot_5763
 vless://06bcd513-ef0b-4c0c-a03b-e25fcda66fe2@ch-gt-02.com:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=storage.yandex.net&fp=firefox&security=reality&pbk=IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY&sid=40ce08cf20c67003#%40nekopingbot_6609
 vless://06d371b4-84d5-46a6-8e9c-b12c88bd78ca@89.34.219.222:8443?alpn=http%2F1.1&encryption=none&fp=chrome&security=tls&sni=ge.flen-service.biz&type=tcp#filembad-116
-vless://06d371b4-84d5-46a6-8e9c-b12c88bd78ca@89.34.219.222:8443?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=ge.flen-service.biz#filembad-101
-vless://06d4887e-9e2c-45a3-a0ac-309f4e47f047@mobinhost.com:443/?type=ws&encryption=none&flow=&host=cdn-two.mr-cloud.ir&path=%2Fao0s41N5cxHj2bMQx1iv8oR&security=tls&sni=cdn-two.mr-cloud.ir&alpn=h2&fp=chrome#%40v2Meli
