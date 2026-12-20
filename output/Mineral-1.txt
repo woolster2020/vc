@@ -142,6 +142,7 @@ hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?allow_insecure
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1#@OutlineReleasedKey
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1&security=tls#@OutlineReleasedKey
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1&security=tls&sni=promo.betust.net#@OutlineReleasedKey
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?sni=promo.betust.net&allow_insecure=1#@V2ray_Collector
 hysteria2://eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4@173.249.207.119:443?sni=cfg.summerleaf.me#@V2ray_Collector
 hysteria2://fa937345-6d3e-4ff4-8127-1a836987a0db@195.63.128.21:10444/?security=tls&sni=germany.cloudhouse1.ru#@OutlineReleasedKey
 hysteria2://fa937345-6d3e-4ff4-8127-1a836987a0db@195.63.128.21:10444/?sni=germany.cloudhouse1.ru#@V2ray_Collector
@@ -497,4 +498,3 @@ trojan://64a59181551b5773e390bd717a7b7c06@160.16.72.205:1281/?type=tcp&security=
 trojan://64a59181551b5773e390bd717a7b7c06@160.16.72.33:3423/?type=tcp&security=tls&sni=www.nintendogames.net#%F0%9F%87%AF%F0%9F%87%B5%20TCP-TLS%20%7C%20%40v2ray_configs_pool%20%287%29
 trojan://6593b778-e45e-4f94-b5ae-641d4b7b02ae@42.earths.team:443/?type=tcp&security=tls#%F0%9F%87%BA%F0%9F%87%B8US-13.248.169.48-0022
 trojan://665c944d-047d-4659-80d5-3eaac70241a9@139.162.158.172:443/?type=tcp&security=tls&sni=de2-full.privateip.net#%F0%9F%87%A9%F0%9F%87%AADE-139.162.158.172-4721
-trojan://669d0ac7b5b64ebbb1abb75d5d540a5c@104.16.192.145:443/?type=ws&host=jobscareerforlawyers.com&path=%2F6b777a91&security=tls&sni=jobscareerforlawyers.com#%40Hope_Net-join-us-on-Telegram

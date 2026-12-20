@@ -1,3 +1,4 @@
+trojan://ttfang@45.142.120.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%F0%9F%8F%81RELAY-45.142.120.216-0623
 trojan://ttfang@45.146.201.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%F0%9F%8F%81RELAY-45.146.201.194-0623
 trojan://ttfang@45.146.201.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%F0%9F%8F%81RELAY-45.146.201.216-0624
 trojan://ttfang@45.149.12.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%F0%9F%8F%81RELAY-45.149.12.194-0624
@@ -497,4 +498,3 @@ vless://06365f16-fbbb-4cd6-aabb-4d8f6e5b9784@tn.komak-ar-online.online:6000/?enc
 vless://063f79bf-b690-43bd-99d7-18fd0d0f03de@asia5.novahomedesigntips.com:54546/?type=ws&encryption=none&flow=#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20%F0%9F%94%93%20VLESS%20%7C%20%40configtrapi%20%5B27%5D
 vless://06430296-e070-4048-ba38-3662c09e52bc@162.159.3.239:2087/?type=grpc&encryption=none&flow=&security=tls&sni=finland.hiytocloud.ir&alpn=h2%2Chttp%2F1.1&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
 vless://065c5dfa-cb19-4eb5-89ab-53893a7672dc@vip-80.f-sub.cfd:1517/?encryption=none&flow=&host=JouRNaloFbIgdATA.SpRinGeropEn.coM.&type=tcp&headerType=http#Channel
-vless://0665cf1e-0df8-4981-a8de-a366e37c0866@104.18.15.19:8443/?type=ws&encryption=none&flow=&path=%2F%3Fed%3D2560&security=tls&sni=xdol7mayq6wu5kil7wjyrni7o8tnydsafcmhfhn7g6rimbw5o2g6mlm.zjde5.de5.net&alpn=http%2F1.1&fp=chrome#Channel
