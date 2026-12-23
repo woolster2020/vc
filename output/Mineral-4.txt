@@ -1,9 +1,11 @@
+trojan://Trevely@173.245.59.110:443/?type=tcp&security=tls&sni=trojan.trevely.us.kg#%40Hope_Net-join-us-on-Telegram
 trojan://Trojan-Hqv2rayNG@151.101.130.219:443/?type=ws&host=dontskii.hqv2rayng.xyz&path=%2F&security=tls&sni=speedtest.net#%40Hope_Net-join-us-on-Telegram
 trojan://Trojan-Hqv2rayNG@151.101.66.219:443/?type=ws&host=dontskii.hqv2rayng.xyz&security=tls&sni=speedtest.net#%40Hope_Net-join-us-on-Telegram
 trojan://UX82473651@185.14.47.138:443/?type=tcp&security=tls&sni=peaceful-lamprey.otter826.click&allowInsecure=1#@V2ray_Collector
 trojan://UX82473651@185.14.47.138:443?allowInsecure=0&sni=peaceful-lamprey.otter826.click#@V2ray_Collector
 trojan://UX82473651@185.14.47.138:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=peaceful-lamprey.otter826.click#@meliproxyy
 trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#@V2ray_Collector
+trojan://UX82473651@185.14.47.138:443?sni=peaceful-lamprey.otter826.click&allowInsecure=1#@V2ray_Collector
 trojan://UX82473651@185.14.47.138:443?sni=peaceful-lamprey.otter826.click&type=tcp#@V2ray_Collector
 trojan://UX82473651@45.135.228.80:443?allowInsecure=0&sni=faithful-lemming.otter826.click#@V2ray_Collector
 trojan://UX82473651@45.135.228.80:443?allowInsecure=1&sni=faithful-lemming.otter826.click&type=tcp#@OutlineReleasedKey
@@ -496,5 +498,3 @@ trojan://blue2024@141.101.114.139:443/?type=tcp&security=tls&sni=hb.lii2010.us.k
 trojan://blue2024@141.101.115.240:443/?type=tcp&security=tls&sni=hb.lii2010.us.kg&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
 trojan://blue2024@141.101.115.34:443/?type=tcp&security=tls&sni=hb.lii2010.us.kg&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
 trojan://blue2024@141.101.121.90:443/?type=tcp&security=tls&sni=hb.lii2010.us.kg&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
-trojan://blue2024@154.197.64.77:443/?type=tcp&security=tls&sni=ta.promote.icu#%40Hope_Net-join-us-on-Telegram
-trojan://blue2024@159.112.235.208:443/?type=ws&host=tb.promote.icu&path=%2F%3Fed&security=tls&sni=b.promote.icu#%40Hope_Net-join-us-on-Telegram
