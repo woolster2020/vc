@@ -1,3 +1,5 @@
+trojan://NISHIKUITAN111@104.17.202.164:443/?type=tcp&security=tls#%40Hope_Net-join-us-on-Telegram
+trojan://NISHIKUITAN111@104.17.218.123:443/?type=tcp&security=tls#%40Hope_Net-join-us-on-Telegram
 trojan://NISHIKUITAN111@104.17.221.247:443/?type=tcp&security=tls#%40Hope_Net-join-us-on-Telegram
 trojan://NISHIKUITAN111@104.17.244.30:443/?type=tcp&security=tls&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
 trojan://NISHIKUITAN111@104.17.255.213:443/?type=tcp&security=tls&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
@@ -470,7 +472,7 @@ trojan://SvCfTrojanbcdd0a945ddc@[2606:4700:4408::ac40:9bd1]:443?path=%2Ftrojan-c
 trojan://SvCfTrojanbcdd0a945ddc@[2a06:98c1:3120::7]:443?path=%2Ftrojan-cf&security=tls&alpn=http%2F1.1&insecure=0&host=proxy.csctvawtfagent.com&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@meliproxyy
 trojan://SvCfTrojanbcdd0a945ddc@[2a06:98c1:3120::7]:443?path=%2Ftrojan-cf&security=tls&alpn=http%2F1.1&insecure=1&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=1&sni=proxy.csctvawtfagent.com#filembad-155
 trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=%2Ftrojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#%E2%9C%85%40vmessprotocol
-trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=%2Ftrojan-cf&security=tls&insecure=0&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#canfingV2rayNG-159
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=%2Ftrojan-cf&security=tls&insecure=0&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#canfingV2rayNG-132
 trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&type=ws&path=%2Ftrojan-cf&Host=proxy.csctvawtfagent.com#filembad-135
 trojan://SyOxpKxC8u5jgNa3DCZ34y3D9CRenFcaABpYATEeqI2RSaXD76zS8YF0Owl3lZ@219.76.13.181:443/?type=tcp&security=tls&sni=arbettp.freetrade.link#%F0%9F%87%AD%F0%9F%87%B0HK-219.76.13.181-7030
 trojan://T%40_WvT8Ho%40LW%25w_,@172.66.44.214:2053/?type=ws&path=%2FtrGPZDfetEwuO25SAs%3Fed%3D2560&security=tls&sni=NOp-55q.pAgEs.dEv#%F0%9F%8F%81RELAY-172.66.44.214-0770
@@ -496,5 +498,3 @@ trojan://Trojan-Hqv2rayNG@151.101.130.219:443/?type=ws&host=dontskii.hqv2rayng.x
 trojan://Trojan-Hqv2rayNG@151.101.66.219:443/?type=ws&host=dontskii.hqv2rayng.xyz&security=tls&sni=speedtest.net#%40Hope_Net-join-us-on-Telegram
 trojan://UX82473651@185.14.47.138:443/?type=tcp&security=tls&sni=peaceful-lamprey.otter826.click&allowInsecure=1#@V2ray_Collector
 trojan://UX82473651@185.14.47.138:443?allowInsecure=0&sni=peaceful-lamprey.otter826.click#@V2ray_Collector
-trojan://UX82473651@185.14.47.138:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=peaceful-lamprey.otter826.click#@meliproxyy
-trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#@V2ray_Collector

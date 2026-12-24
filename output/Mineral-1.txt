@@ -25,6 +25,7 @@ hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=0#@OutlineReleasedKey
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=0&sni=91.211.27.231#@V2ray_Collector
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls#@OutlineReleasedKey
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&path=%2f#@V2ray_Collector
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&sni=91.211.27.231#@V2ray_Collector
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231#@V2ray_Collector
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231&path=%2f#@OutlineReleasedKey
@@ -197,6 +198,7 @@ socks5://67.201.59.70:4145/#%F0%9F%90%8A88%40oneclickvpnkeys
 socks5://88.210.13.216:1081/#%F0%9F%A7%A616%40oneclickvpnkeys
 socks5://89.188.76.72:1080/#%F0%9F%8F%A059%40oneclickvpnkeys
 socks5://ufCobhydz4Wd:JdFlrZhqHP@69.16.157.244:1080/#%F0%9F%87%AE%F0%9F%87%B9%40oneclickvpnkeys
+socks://Snp1ZmlKNjI6NzViUG9SY0I@216.132.114.27:62000#@meliproxyy
 socks://UTdyTjRkMlM6S3pMODJXM0U@198.87.102.86:62000#@meliproxyy
 socks://VUJYaWNoMEs6VnZVQUZpMkU@72.57.228.87:62000#%40outline_ir
 trojan://0000000@18.238.109.28:443/?type=tcp&security=tls&sni=www.lovelive-anime.jp#%40Hope_Net-join-us-on-Telegram
@@ -496,5 +498,3 @@ trojan://6aWFNbrFDs@need.uno:443/?type=tcp&security=tls#%40Hope_Net-join-us-on-T
 trojan://6b2iIoQyHcLr07x_kB81IfqBsvQ2G7mV@no.krypton.info.tr:967?security=reality&alpn=h3%2Ch2%2Chttp%2F1.1&pbk=y793ZSD-8V_3cvSZZOkPQznD0M-XS6PnW9TChOH4ak4&host=no.krypton.info.tr&headerType=none&fp=chrome&type=tcp&sni=cbc.ca&sid=32c65dd44fbb12ae#@meliproxyy
 trojan://6b7f37af-a853-4f01-a031-5fa4eca4f5bf@141.193.213.10:443/?type=ws&host=ads.ruangguru.com.cyylr.eu.cc&path=%2Fin-do&security=tls&sni=ads.ruangguru.com.cyylr.eu.cc#%40nekopingbot_7862
 trojan://6c0ed3fb-f0b0-5b53-a762-f8f8d832bdba@104.21.69.44:8443/?type=ws&path=trojan-ws%2F%3Fed%3D2048&security=tls&sni=vfarid.xcdi.woRkers.DeV
-trojan://6c0ed3fb-f0b0-5b53-a762-f8f8d832bdba@104.26.12.31:2053/?type=ws&host=vfarid.xcdi.wOrkERS.DeV&path=trojan-ws%2F%3Fed%3D2048&security=tls&sni=vfarid.xcdi.wOrkERS.DeV#%40Hope_Net-join-us-on-Telegram
-trojan://6c0ed3fb-f0b0-5b53-a762-f8f8d832bdba@172.67.204.84:8443/?type=ws&host=vfarid.xcdi.woRkers...&security=tls&sni=vfarid.xcdi.woRkers.DeV
