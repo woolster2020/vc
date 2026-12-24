@@ -1,67 +1,63 @@
-trojan://87c5hqdb-jdqw-rflj-zojl-e3n0wwhfct97@127.0.0.1:1080?security=tls&type=tcp# LAST UPDATE: 2026/12/24 | 03:25
-trojan://i9blbbf6-bgdf-vjac-to6q-6limp47xazud@127.0.0.1:2080?security=tls&type=tcp#This is a free trial project.
-trojan://36904c6j-ikbj-0ie2-4lng-ulh2mslrcevd@127.0.0.1:4080?security=tls&type=tcp# GitHub Argh94  
-trojan://Mitivpn@151.101.110.219:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#JP   TROJAN-TCP-TLS - FASTLY  151.101.110.219
+trojan://dhhiwk7l-0pd9-7tzm-gu5f-pnsko3dsx1zc@127.0.0.1:1080?security=tls&type=tcp# LAST UPDATE: 2026/12/24 | 07:23
+trojan://bbjzi182-s9rs-s6d9-ga8v-fixcd9z066zd@127.0.0.1:2080?security=tls&type=tcp#This is a free trial project.
+trojan://v1oe3sv5-3n9c-dk02-jeuf-o43s7xynobkm@127.0.0.1:4080?security=tls&type=tcp# GitHub Argh94  
+trojan://6c862415-30d2-4813-8e49-42e99a0bd415@104.16.72.101:443?sni=space.byu.id.yxls.eu.cc&peer=space.byu.id.yxls.eu.cc&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  104.16.72.101
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#SG   TROJAN-TCP-TLS - G-Core Labs S.A.  45.135.228.80
 trojan://humanity@104.19.229.21:443?sni=www.calmloud.com&peer=www.calmloud.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  104.19.229.21
+trojan://mitivpn@188.114.97.6:443?sni=cdn.de.linko1.ir&peer=cdn.de.linko1.ir&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  188.114.97.6
+trojan://dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q@185.137.157.149:443?security=tls#DE   TROJAN-TCP-TLS - ARISK-COMMUNICATIONS-INC  185.137.157.149
+trojan://humanity@185.18.250.252:443?sni=www.calmlunch.com&peer=www.calmlunch.com&security=tls#CH   TROJAN-TCP-TLS - Cloudflare London, LLC  185.18.250.252
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.118.203:443?sni=blog.discovergreatjobsandadvanceyourcareer.com&peer=blog.discovergreatjobsandadvanceyourcareer.com&security=tls#US   TROJAN-TCP-TLS  66.163.118.203
+trojan://humanity@127.0.0.1:40443?sni=www.creationlong.org&peer=www.creationlong.org&security=tls#XX   TROJAN-TCP-TLS  127.0.0.1
+trojan://8r%3C%5B9%27l6hAO%238ZQi@8.6.112.0:2096?sni=Koma-YT.PAGeS.Dev&peer=Koma-YT.PAGeS.Dev&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  8.6.112.0
+trojan://MiTiVPN@167.82.96.58:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  167.82.96.58
+trojan://mitivpn@199.232.78.158:443?sni=global.fastly.com&peer=global.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  199.232.78.158
+trojan://bpb-trojan@104.26.5.57:443?sni=kargar001.pages.dev&peer=kargar001.pages.dev&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  104.26.5.57
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?sni=t21.emnode.top&peer=t21.emnode.top&security=tls#SC   TROJAN-TCP-TLS - AKILE LTD  156.226.174.41
+trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&peer=inviting-serval.otter826.click&security=tls#AU   TROJAN-TCP-TLS - G-Core Labs S.A.  87.121.33.206
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.155.158:443?sni=resources.nextjobopportunityandclaimyouridealrole.com&peer=resources.nextjobopportunityandclaimyouridealrole.com&security=tls#US   TROJAN-TCP-TLS - DQECOM  216.152.155.158
+trojan://nzrc4ma4087c1ukr@188.114.96.4:2083?sni=dl2.rahetejarat.com&peer=dl2.rahetejarat.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  188.114.96.4
+trojan://humanity@172.64.152.23:443?sni=www.calmlunch.com&peer=www.calmlunch.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  172.64.152.23
+trojan://MiTiVPN@151.101.56.7:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  151.101.56.7
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.127.154:443?sni=www.indyourperfectremotetechjobfromthecomfortofhome.com&peer=www.indyourperfectremotetechjobfromthecomfortofhome.com&security=tls#US   TROJAN-TCP-TLS  66.163.127.154
+trojan://MiTiVPN@185.31.18.255:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  185.31.18.255
+trojan://MiTiVPN@167.82.79.164:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  167.82.79.164
 trojan://4ea1d07c-41c2-42b5-954d-414fee051856@df.xiguajiasu.xyz:46002?security=tls#XX   TROJAN-TCP-TLS  None
+trojan://tESuGy0yX3CpeQkpiLtswLsyZOJM0ZuO60MImYbnSfk%3D@nexia.gocoffee2.com:8585?sni=android.com&peer=android.com&security=reality#US   TROJAN-TCP-REALITY  147.90.59.78
+trojan://humanity@141.193.213.11:443?sni=www.calmloud.com&peer=www.calmloud.com&security=tls#US   TROJAN-TCP-TLS - Cloudflare London, LLC  141.193.213.11
+trojan://humanity@104.18.9.83:443?security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  104.18.9.83
+trojan://nzrc4ma4087c1ukr@104.18.154.96:2083?sni=dl2.rahetejarat.com&peer=dl2.rahetejarat.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  104.18.154.96
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.156.159:443?sni=resources.healthcarejobshubenhancemedicalprofessionalskillstoday.com&peer=resources.healthcarejobshubenhancemedicalprofessionalskillstoday.com&security=tls#US   TROJAN-TCP-TLS - DQECOM  216.152.156.159
+trojan://Mitivpn@167.82.101.251:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  167.82.101.251
+trojan://SoftNetConnect@83.228.230.226:2087?sni=www.yahoo.com&peer=www.yahoo.com&security=reality#CH   TROJAN-TCP-REALITY - Infomaniak Network SA  83.228.230.226
+trojan://3c4e10af98c30972@23.247.137.64:443?sni=n2.gladns.com&peer=n2.gladns.com&security=tls#US   TROJAN-TCP-TLS - NATOLAB  23.247.137.64
+trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?sni=jiangjc.pages.dev&peer=jiangjc.pages.dev&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  104.18.41.190
+trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?sni=static.anmbl.com&peer=static.anmbl.com&security=reality#GB   TROJAN-TCP-REALITY  31.76.102.62
+trojan://MiTiVPN@199.232.78.160:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  199.232.78.160
+trojan://MiTiVPN@199.232.78.20:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  199.232.78.20
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?sni=proxy.csctvawtfagent.com&peer=proxy.csctvawtfagent.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  172.67.155.224
+trojan://MiTiVPN@151.101.56.6:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  151.101.56.6
+trojan://humanity@45.128.76.242:443?sni=www.trusteeforward.com&peer=www.trusteeforward.com&security=tls#SC   TROJAN-TCP-TLS - CLOUDFLARENET  45.128.76.242
+trojan://cMCQxnflDO@31.76.10.180:36508?security=none#GB   TROJAN-TCP-NTLS  31.76.10.180
+trojan://nzrc4ma4087c1ukr@188.114.96.5:2083?sni=dl2.rahetejarat.com&peer=dl2.rahetejarat.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  188.114.96.5
+trojan://Mitivpn@151.101.110.219:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#JP   TROJAN-TCP-TLS - FASTLY  151.101.110.219
+trojan://44e660b0ee21cf3ac66aee2c08af85d2@160.16.107.37:3169?sni=www.nintendogames.net&peer=www.nintendogames.net&security=tls#JP   TROJAN-TCP-TLS - SAKURA Internet Inc.  160.16.107.37
+trojan://humanity@188.114.98.0:443?sni=www.calmlunch.com&peer=www.calmlunch.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  188.114.98.0
+trojan://q40A_5jyfqg8X1i__GcNfA@ipfaast2.kingmna.com:443?sni=office.net&peer=office.net&security=tls#FR   TROJAN-TCP-TLS  90.98.49.7
+trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&peer=logical-kodiak.otter826.click&security=tls#JP   TROJAN-TCP-TLS - G-Core Labs S.A.  94.177.131.173
+trojan://FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D@kuame.missionsec.us:443?sni=kuame.missionsec.us&peer=kuame.missionsec.us&security=tls#JP   TROJAN-TCP-TLS - Klayer LLC  93.93.246.88
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&peer=107.174.218.92&security=tls#US   TROJAN-TCP-TLS - AS-COLOCROSSING  107.174.218.92
+trojan://MiTiVPN@167.82.101.75:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  167.82.101.75
 trojan://humanity@8.47.69.0:443?sni=www.pleadcourt.org&peer=www.pleadcourt.org&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  8.47.69.0
 trojan://ba74833c-8c0f-4dcd-8cbc-13e3c32d3765@185.236.233.111:2053?sni=ftp.debian.org&peer=ftp.debian.org&security=tls#NL   TROJAN-TCP-TLS - Pq Hosting Plus S.r.l.  185.236.233.111
 trojan://BxceQaOe@219.79.214.159:443?sni=t.me%2Fripaojiedian&peer=t.me%2Fripaojiedian&security=tls#HK   TROJAN-TCP-TLS - HKT Limited  219.79.214.159
-trojan://humanity@172.64.152.23:443?sni=www.calmlunch.com&peer=www.calmlunch.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  172.64.152.23
-trojan://SoftNetConnect@83.228.230.226:2087?sni=www.yahoo.com&peer=www.yahoo.com&security=reality#CH   TROJAN-TCP-REALITY - Infomaniak Network SA  83.228.230.226
-trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&peer=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&security=tls#DE   TROJAN-TCP-TLS - Hetzner Online GmbH  159.69.25.32
-trojan://MiTiVPN@199.232.78.160:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  199.232.78.160
-trojan://MiTiVPN@151.101.56.6:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  151.101.56.6
-trojan://nzrc4ma4087c1ukr@188.114.96.4:2083?sni=dl2.rahetejarat.com&peer=dl2.rahetejarat.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  188.114.96.4
-trojan://MiTiVPN@167.82.96.58:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  167.82.96.58
-trojan://Mitivpn@167.82.101.251:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  167.82.101.251
-trojan://humanity@45.130.125.96:443?sni=www.calmloud.com&peer=www.calmloud.com&security=tls#SC   TROJAN-TCP-TLS - CLOUDFLARENET  45.130.125.96
-trojan://dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q@185.137.157.149:443?security=tls#DE   TROJAN-TCP-TLS - ARISK-COMMUNICATIONS-INC  185.137.157.149
-trojan://cMCQxnflDO@31.76.10.180:36508?security=none#GB   TROJAN-TCP-NTLS  31.76.10.180
-trojan://humanity@104.18.32.47:443?sni=www.multiplydose.com&peer=www.multiplydose.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  104.18.32.47
-trojan://MiTiVPN@167.82.76.27:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  167.82.76.27
-trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?sni=static.anmbl.com&peer=static.anmbl.com&security=reality#GB   TROJAN-TCP-REALITY  31.76.102.62
-trojan://nzrc4ma4087c1ukr@104.18.154.96:2083?sni=dl2.rahetejarat.com&peer=dl2.rahetejarat.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  104.18.154.96
-trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&peer=logical-kodiak.otter826.click&security=tls#JP   TROJAN-TCP-TLS - G-Core Labs S.A.  94.177.131.173
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.155.158:443?sni=resources.nextjobopportunityandclaimyouridealrole.com&peer=resources.nextjobopportunityandclaimyouridealrole.com&security=tls#US   TROJAN-TCP-TLS - DQECOM  216.152.155.158
-trojan://eadc39f6-48cf-4f35-b786-7d8606bb01a8@152.175.12.244:55619?sni=www.biliimg.com&peer=www.biliimg.com&security=tls#CL   TROJAN-TCP-TLS - TELEFONICA CHILE S.A.  152.175.12.244
-trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?sni=proxy.csctvawtfagent.com&peer=proxy.csctvawtfagent.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  104.21.13.111
-trojan://humanity@45.128.76.242:443?sni=www.trusteeforward.com&peer=www.trusteeforward.com&security=tls#SC   TROJAN-TCP-TLS - CLOUDFLARENET  45.128.76.242
-trojan://8r%3C%5B9%27l6hAO%238ZQi@8.6.112.0:2096?sni=Koma-YT.PAGeS.Dev&peer=Koma-YT.PAGeS.Dev&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  8.6.112.0
-trojan://63db084a-e2ce-46db-9dd6-d4ed2c3d2663@sg01.freeflyingcloud.xyz:35702?sni=sg01.freeflyingcloud.xyz&peer=sg01.freeflyingcloud.xyz&security=tls#XX   TROJAN-TCP-TLS  None
-trojan://MiTiVPN@185.31.18.255:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  185.31.18.255
-trojan://nzrc4ma4087c1ukr@188.114.96.5:2083?sni=dl2.rahetejarat.com&peer=dl2.rahetejarat.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  188.114.96.5
-trojan://tESuGy0yX3CpeQkpiLtswLsyZOJM0ZuO60MImYbnSfk%3D@nexia.gocoffee2.com:8585?sni=android.com&peer=android.com&security=reality#US   TROJAN-TCP-REALITY  147.90.59.78
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?sni=t21.emnode.top&peer=t21.emnode.top&security=tls#SC   TROJAN-TCP-TLS - AKILE LTD  156.226.174.41
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&peer=hk.catxstar.com&security=tls#US   TROJAN-TCP-TLS - Nearoute Limited  157.254.38.210
-trojan://6ec301428255a78a1d826988d86cc87e@95.40.110.184:50887?sni=www.nintendogames.net&peer=www.nintendogames.net&security=tls#HK   TROJAN-TCP-TLS - AMAZON-02  95.40.110.184
-trojan://humanity@104.16.71.213:443?sni=www.calmlunch.com&peer=www.calmlunch.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  104.16.71.213
-trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&peer=inviting-serval.otter826.click&security=tls#AU   TROJAN-TCP-TLS - G-Core Labs S.A.  87.121.33.206
-trojan://MiTiVPN@167.82.79.164:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  167.82.79.164
-trojan://humanity@141.193.213.11:443?sni=www.calmloud.com&peer=www.calmloud.com&security=tls#US   TROJAN-TCP-TLS - Cloudflare London, LLC  141.193.213.11
-trojan://bpb-trojan@104.26.5.57:443?sni=kargar001.pages.dev&peer=kargar001.pages.dev&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  104.26.5.57
-trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&peer=107.174.218.92&security=tls#US   TROJAN-TCP-TLS - AS-COLOCROSSING  107.174.218.92
-trojan://q40A_5jyfqg8X1i__GcNfA@ipfaast2.kingmna.com:443?sni=office.net&peer=office.net&security=tls#FR   TROJAN-TCP-TLS  90.98.49.7
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.118.203:443?sni=blog.discovergreatjobsandadvanceyourcareer.com&peer=blog.discovergreatjobsandadvanceyourcareer.com&security=tls#US   TROJAN-TCP-TLS  66.163.118.203
-trojan://MiTiVPN@199.232.78.20:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  199.232.78.20
-trojan://humanity@188.114.98.0:443?sni=www.calmlunch.com&peer=www.calmlunch.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  188.114.98.0
-trojan://FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D@kuame.missionsec.us:443?sni=kuame.missionsec.us&peer=kuame.missionsec.us&security=tls#JP   TROJAN-TCP-TLS - Klayer LLC  93.93.246.88
-trojan://BWDcALS5TU@lllliraniv2rayllll.norooz.shop:2083?sni=lllliraniv2rayllll.norooz.shop&peer=lllliraniv2rayllll.norooz.shop&security=tls#XX   TROJAN-TCP-TLS  None
-trojan://44e660b0ee21cf3ac66aee2c08af85d2@160.16.107.37:3169?sni=www.nintendogames.net&peer=www.nintendogames.net&security=tls#JP   TROJAN-TCP-TLS - SAKURA Internet Inc.  160.16.107.37
-trojan://humanity@104.18.9.83:443?security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  104.18.9.83
 trojan://humanity@172.67.180.92:443?sni=www.multiplydose.com&peer=www.multiplydose.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  172.67.180.92
-trojan://humanity@127.0.0.1:40443?sni=www.creationlong.org&peer=www.creationlong.org&security=tls#XX   TROJAN-TCP-TLS  127.0.0.1
-trojan://humanity@185.18.250.252:443?sni=www.calmlunch.com&peer=www.calmlunch.com&security=tls#CH   TROJAN-TCP-TLS - Cloudflare London, LLC  185.18.250.252
-trojan://mitivpn@188.114.97.6:443?sni=cdn.de.linko1.ir&peer=cdn.de.linko1.ir&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  188.114.97.6
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.156.159:443?sni=resources.healthcarejobshubenhancemedicalprofessionalskillstoday.com&peer=resources.healthcarejobshubenhancemedicalprofessionalskillstoday.com&security=tls#US   TROJAN-TCP-TLS - DQECOM  216.152.156.159
-trojan://mitivpn@199.232.78.158:443?sni=global.fastly.com&peer=global.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  199.232.78.158
-trojan://MiTiVPN@167.82.101.75:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  167.82.101.75
+trojan://6ec301428255a78a1d826988d86cc87e@95.40.110.184:50887?sni=www.nintendogames.net&peer=www.nintendogames.net&security=tls#HK   TROJAN-TCP-TLS - AMAZON-02  95.40.110.184
+trojan://MiTiVPN@167.82.76.27:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  167.82.76.27
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&peer=hk.catxstar.com&security=tls#US   TROJAN-TCP-TLS - Nearoute Limited  157.254.38.210
+trojan://eadc39f6-48cf-4f35-b786-7d8606bb01a8@152.175.12.244:55619?sni=www.biliimg.com&peer=www.biliimg.com&security=tls#CL   TROJAN-TCP-TLS - TELEFONICA CHILE S.A.  152.175.12.244
+trojan://humanity@104.18.32.47:443?sni=www.multiplydose.com&peer=www.multiplydose.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  104.18.32.47
 trojan://11db5e3b2c07473e989a8443d2dcab0e@panel.jeprost.ir:2097?sni=dl.google.com&peer=dl.google.com&security=reality#XX   TROJAN-TCP-REALITY  None
-trojan://nzrc4ma4087c1ukr@188.114.96.1:2083?sni=dl2.rahetejarat.com&peer=dl2.rahetejarat.com&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  188.114.96.1
-trojan://ffa7b2ef-fffe-4643-b67c-f9fb9fa65766@trj.thugiping.com:443?sni=grmtrj.thugiping.com&peer=grmtrj.thugiping.com&security=tls#DE   TROJAN-TCP-TLS - Arvancloud Global Technologies L.L.C  185.204.168.79
-trojan://MiTiVPN@151.101.56.7:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#US   TROJAN-TCP-TLS - FASTLY  151.101.56.7
-trojan://6c862415-30d2-4813-8e49-42e99a0bd415@104.16.72.101:443?sni=space.byu.id.yxls.eu.cc&peer=space.byu.id.yxls.eu.cc&security=tls#XX   TROJAN-TCP-TLS - CLOUDFLARENET  104.16.72.101
 trojan://0000000@18.238.109.28:443/?type=tcp&security=tls&sni=www.lovelive-anime.jp#%40Hope_Net-join-us-on-Telegram
 trojan://0000000@3.168.86.26:443/?type=tcp&security=tls&sni=www.lovelive-anime.jp#%40Hope_Net-join-us-on-Telegram
 trojan://0000000@3.168.86.35:443/?type=tcp&security=tls&sni=www.lovelive-anime.jp#%40Hope_Net-join-us-on-Telegram
@@ -71,10 +67,8 @@ trojan://02bc16fa-86f3-4f12-8d83-132264bfd20d@152.175.12.244:55619?allowInsecure
 trojan://02bc16fa-86f3-4f12-8d83-132264bfd20d@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%5Bwww.v2nodes.com%5D%20trojan-ZA-...%202
 trojan://02bc16fa-86f3-4f12-8d83-132264bfd20d@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%E5%8D%97%E9%9D%9E%20%7C%20ZAF
 trojan://02bc16fa-86f3-4f12-8d83-132264bfd20d@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%E5%8D%97%E9%9D%9E%20%7C%20ZAF%20%231
-trojan://02bc16fa-86f3-4f12-8d83-132264bfd20d@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%F0%9F%87%AD%F0%9F%87%B0249577%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FLonUp_M
 trojan://02bc16fa-86f3-4f12-8d83-132264bfd20d@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%F0%9F%87%BF%F0%9F%87%A6%5Bwww.v2nodes.com%5D%20trojan-ZA-...
 trojan://02bc16fa-86f3-4f12-8d83-132264bfd20d@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#
-trojan://02bc16fa-86f3-4f12-8d83-132264bfd20d@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#[openproxylist.com]trojan-ZA
 trojan://02bc16fa-86f3-4f12-8d83-132264bfd20d@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#Join+Telegram:@Farah_VPN
 trojan://02e653c9-7c93-46a9-999d-11834bd0c577@132.145.51.172:443/?type=tcp&security=tls#%F0%9F%87%AC%F0%9F%87%A7GB-132.145.51.172-2556
 trojan://02e653c9-7c93-46a9-999d-11834bd0c577@132.145.51.172:443?security=tls#%F0%9F%87%AC%F0%9F%87%A7GB-132.145.51.172-3401
@@ -99,7 +93,6 @@ trojan://05bf7037-a3d0-3d4a-96ea-fc4787f798e0@scloud44.jafiyun.ltd:22044?securit
 trojan://05bf7037-a3d0-3d4a-96ea-fc4787f798e0@scloud45.jafiyun.world:22045?security=tls&sni=scloud45.jafiyun.world#%F0%9F%87%A8%F0%9F%87%B3CN-183.249.20.192-059
 trojan://05bf7037-a3d0-3d4a-96ea-fc4787f798e0@scloud47.jafiyun.world:22047?security=tls&sni=scloud47.jafiyun.world#%F0%9F%87%A8%F0%9F%87%B3CN-120.240.82.60-060
 trojan://05bf7037-a3d0-3d4a-96ea-fc4787f798e0@scloud50.jafiyun.ltd:22050?security=tls&sni=scloud50.jafiyun.ltd#%F0%9F%87%A8%F0%9F%87%B3CN-120.240.82.60-061
-trojan://05bf7037-a3d0-3d4a-96ea-fc4787f798e0@scloud50.jafiyun.ltd:22050?security=tls&sni=scloud50.jafiyun.ltd#filembad-90
 trojan://05bf7037-a3d0-3d4a-96ea-fc4787f798e0@scloud52.jafiyun.world:22052?security=tls&sni=scloud52.jafiyun.world#%F0%9F%87%A8%F0%9F%87%B3CN-183.249.20.192-049
 trojan://05bf7037-a3d0-3d4a-96ea-fc4787f798e0@scloud53.jafiyun.world:22053?security=tls&sni=scloud53.jafiyun.world#%F0%9F%87%A8%F0%9F%87%B3CN-183.249.20.192-050
 trojan://05bf7037-a3d0-3d4a-96ea-fc4787f798e0@scloud54.jafiyun.world:22054?security=tls&sni=scloud54.jafiyun.world#%F0%9F%87%A8%F0%9F%87%B3CN-183.249.20.192-051
@@ -138,7 +131,6 @@ trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@169.197.140.214:443?security=tls&sni=c
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@172.67.176.46:443/?type=ws&path=%2F6b777a91&security=tls&sni=jobscareerfortoday.com#%40Hope_Net-join-us-on-Telegram
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@193.108.119.15:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=courses.iloverussia2026.com#@AZARBAYJB1
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@193.108.119.15:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=courses.iloverussia2026.com#Join+Telegram:@Farah_VPN
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@208.69.78.158:443?fp=chrome&security=tls&sni=api.yourultimateprofessionalcareerhub.com&type=tcp#@V2ray_Collector
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@208.69.78.208:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=resources.yourultimateprofessionalcareerhub.com#@V2ray_Collector
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@208.69.78.33:443?allowInsecure=0&sni=courses.yourultimateprofessionalcareerhub.com#@OutlineReleasedKey
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@208.69.78.33:443?allowInsecure=0&sni=courses.yourultimateprofessionalcareerhub.com#CH
@@ -182,9 +174,7 @@ trojan://0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b@152.175.12.244:55619?allowInsecure
 trojan://0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%E9%98%BF%E8%81%94%E9%85%8B%20%7C%20ARE%20%231%203
 trojan://0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%E9%98%BF%E8%81%94%E9%85%8B%20%7C%20ARE%20%231%204
 trojan://0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%F0%9F%87%A6%F0%9F%87%AA%20%E9%98%BF%E8%81%94%E9%85%8B%20%7C%20ARE%20%231
-trojan://0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#
 trojan://0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#[openproxylist.com]
-trojan://0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#[openproxylist.com]trojan-AE
 trojan://0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#Join+Telegram:@Farah_VPN
 trojan://0c6a3341e8d5ab17@103.172.116.196:3389?security=tls#%F0%9F%87%B8%F0%9F%87%ACSG-103.172.116.196-2950
 trojan://0cc6b4268dea0ba8@60.249.3.231:3389/?type=tcp&security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.231-2426
@@ -211,7 +201,6 @@ trojan://114ad614-fe6c-4422-b0af-be6161190d7a@172.67.211.136:443/?type=tcp&secur
 trojan://1187ba87-8ebc-4a07-aa89-b331ed2cb356@172.66.44.109:443/?type=ws&host=meti-u9d.pages.dev&path=%2FTelegram%40V2ray_Alpha%2F%3Fed%3D2560&security=tls&sni=meti-u9d.pages.dev#%40Hope_Net-join-us-on-Telegram
 trojan://1187ba87-8ebc-4a07-aa89-b331ed2cb356@172.66.47.147:443/?type=ws&host=meti-u9d.pages.dev&path=%2FTelegram%40V2ray_Alpha%2F%3Fed%3D2560&security=tls&sni=meti-u9d.pages.dev#%40Hope_Net-join-us-on-Telegram
 trojan://11ae0edd-2f63-4495-8683-037abbda9986@146.70.158.111:443?security=tls&sni=amin.karkas1.ir&type=ws&path=/6vuNVgOFnqUEvj0sNkGkxxW7&Host=amin.karkas1.ir#%F0%9F%87%AB%F0%9F%87%B7FR-146.70.158.111-8386
-trojan://11db5e3b2c07473e989a8443d2dcab0e@panel.jeprost.ir:2097?security=reality&pbk=9iN1Ontpn1AO02bWXZI_jiz1cKny96WvXP40XIPdKD4&headerType=&fp=chrome&spx=%2F309df07f3b8d04e&type=tcp&sni=dl.google.com&sid=eeb4eac34a#MTMVPN-217
 trojan://11db5e3b2c07473e989a8443d2dcab0e@panel.jeprost.ir:2097?security=reality&pbk=9iN1Ontpn1AO02bWXZI_jiz1cKny96WvXP40XIPdKD4&headerType=&fp=chrome&spx=/309df07f3b8d04e&type=tcp&sni=dl.google.com&sid=eeb4eac34a#MTMVPN-217
 trojan://11db5e3b2c07473e989a8443d2dcab0e@panel.jeprost.ir:2097?security=reality&pbk=9iN1Ontpn1AO02bWXZI_jiz1cKny96WvXP40XIPdKD4&headerType=&fp=chrome&spx=/309df07f3b8d04e&type=tcp&sni=dl.google.com&sid=eeb4eac34a#Join+Telegram:@Farah_VPN
 trojan://12345678@198.62.62.4:443/?type=ws&host=7bdfb97a.ikl.pages.dev&path=%2F7bdfb97a.ikl.pages.dev&security=tls&sni=7bdfb97a.ikl.pages.dev#%F0%9F%92%AE19%40oneclickvpnkeys
@@ -354,16 +343,14 @@ trojan://3c4e10af98c30972@23.247.137.64:443?mode=gun&security=tls&fp=chrome&type
 trojan://3d450416-477c-4bbe-b161-8c21da04b9e4@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%E5%B7%B4%E8%A5%BF%20%7C%20BRA%20%231
 trojan://3d450416-477c-4bbe-b161-8c21da04b9e4@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%F0%9F%87%A7%F0%9F%87%B7%20%E5%B7%B4%E8%A5%BF%20%7C%20BRA%20%231
 trojan://3d450416-477c-4bbe-b161-8c21da04b9e4@152.175.12.244:55619?security=tls&sni=www.biliimg.com#%F0%9F%87%AD%F0%9F%87%B0%20%F0%9F%94%A5Join%2BTelegram%3A%40Farah_VPN%F0%9F%9F%A3
-trojan://3d450416-477c-4bbe-b161-8c21da04b9e4@152.175.12.244:55619?security=tls&sni=www.biliimg.com#%F0%9F%87%AD%F0%9F%87%B0249583%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FLonUp_M
 trojan://3df56fd0-d1b7-4793-b877-acd356d960f3@172.66.44.56:443/?type=ws&host=aestingdownloadupload.pages.dev&path=%2FTelegram%40V2ray_Alpha%2F%3Fed%3D2560&security=tls&sni=pages.dev#%40Hope_Net-join-us-on-Telegram
 trojan://3eb7c0bc-7e98-4eb2-bcda-a083b977c843@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%E7%91%9E%E5%85%B8%20%7C%20SWE%20%231
 trojan://3eb7c0bc-7e98-4eb2-bcda-a083b977c843@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%E7%91%9E%E5%85%B8%20%7C%20SWE%20%231%202
 trojan://3eb7c0bc-7e98-4eb2-bcda-a083b977c843@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%E7%91%9E%E5%85%B8%20%7C%20SWE%20%231%203
 trojan://3eb7c0bc-7e98-4eb2-bcda-a083b977c843@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%E7%91%9E%E5%85%B8%20%7C%20SWE%20%233%203
 trojan://3eb7c0bc-7e98-4eb2-bcda-a083b977c843@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%F0%9F%87%B8%F0%9F%87%AA%20%E7%91%9E%E5%85%B8%20%7C%20SWE%20%231
-trojan://3eb7c0bc-7e98-4eb2-bcda-a083b977c843@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#
 trojan://3eb7c0bc-7e98-4eb2-bcda-a083b977c843@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#[openproxylist.com]
-trojan://3eb7c0bc-7e98-4eb2-bcda-a083b977c843@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#[openproxylist.com]trojan-SE
+trojan://3eb7c0bc-7e98-4eb2-bcda-a083b977c843@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#
 trojan://3eb7c0bc-7e98-4eb2-bcda-a083b977c843@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#Join+Telegram:@Farah_VPN
 trojan://3febb05ea76a940f@60.249.3.125:3389/?type=tcp&security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.125-2329
 trojan://3febb05ea76a940f@60.249.3.125:3389?security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.125-3174
@@ -414,7 +401,6 @@ trojan://4e9ba37c-f557-4f30-9603-7be27810b617@152.175.12.244:55619?allowInsecure
 trojan://4e9ba37c-f557-4f30-9603-7be27810b617@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#@VPsave
 trojan://4e9ba37c-f557-4f30-9603-7be27810b617@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#06
 trojan://4e9ba37c-f557-4f30-9603-7be27810b617@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#
-trojan://4e9ba37c-f557-4f30-9603-7be27810b617@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#[openproxylist.com]
 trojan://4e9ba37c-f557-4f30-9603-7be27810b617@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#Join+Telegram:@Farah_VPN
 trojan://4e9ba37c-f557-4f30-9603-7be27810b617@152.175.12.244:55619?security=tls&sni=www.biliimg.com#%F0%9F%87%AD%F0%9F%87%B0HK-152.175.12.244-0669
 trojan://4ea1d07c-41c2-42b5-954d-414fee051856@df.xiguajiasu.xyz:46002#%F0%9F%87%A8%F0%9F%87%B3_CN_%E4%B8%AD%E5%9B%BD_15
@@ -498,3 +484,17 @@ trojan://53249200-30ff-436f-a032-0bb00605f8f9@172.67.219.196:443/?type=tcp&secur
 trojan://54080134-2cba-4535-8599-95650bd9aa54@152.67.160.174:443/?type=tcp&security=tls#%F0%9F%87%AE%F0%9F%87%B3IN-152.67.160.174-0671
 trojan://54080134-2cba-4535-8599-95650bd9aa54@152.67.160.174:443?security=tls#%F0%9F%87%AE%F0%9F%87%B3IN-152.67.160.174-1498
 trojan://5453ae26-250d-4e79-b4ec-016baf806865@172.67.204.22:443/?type=ws&path=%2FOYzPAeaZdXUq2d6J3gc4aj&security=tls&sni=1SdfghJk.890602.xyz#%F0%9F%8F%81RELAY-172.67.204.22-1327
+trojan://5453ae26-250d-4e79-b4ec-016baf806865@172.67.210.210:443/?type=ws&host=1cc.852224.ggff.net&path=%2FOYzPAeaZdXUq2d6J3gc4aj&security=tls&sni=1cc.852224.ggff.net#%F0%9F%9B%9F58%40oneclickvpnkeys
+trojan://555034c8-6420-45d0-893c-905c02342150@51.83.186.142:443/?type=tcp&security=tls&sni=pl1.trojanvh.xyz#%F0%9F%87%B5%F0%9F%87%B1PL-51.83.186.142-2627
+trojan://555034c8-6420-45d0-893c-905c02342150@51.83.186.142:443?security=tls&sni=pl1.trojanvh.xyz#%F0%9F%87%B5%F0%9F%87%B1PL-51.83.186.142-3472
+trojan://555034c8-6420-45d0-893c-905c02342150@51.83.186.142:80/?type=tcp&security=tls&sni=pl1.trojanvh.xyz#%F0%9F%87%B5%F0%9F%87%B1PL-51.83.186.142-3656
+trojan://555034c8-6420-45d0-893c-905c02342150@51.83.186.142:80?security=tls&sni=pl1.trojanvh.xyz#%F0%9F%87%B5%F0%9F%87%B1PL-51.83.186.142-4501
+trojan://559c3b5f-3dd1-47e4-94ad-017cb392a7ba@104.26.8.202:443/?type=ws&host=de1.trojanvpn.dE&path=%2Fpath%2FAlfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config---Alfred_Config&security=tls&sni=de1.trojanvpn.de#%40Hope_Net-join-us-on-Telegram
+trojan://5623be5f-c9da-4511-81a9-b4b39b16edae@103.173.255.127:443?security=tls&sni=sbank.ir#%F0%9F%87%BB%F0%9F%87%B3VN-103.173.255.127-3670
+trojan://5623be5f-c9da-4511-81a9-b4b39b16edae@103.173.255.21:443?security=tls&sni=sbank.ir#%F0%9F%87%BB%F0%9F%87%B3VN-103.173.255.21-3553
+trojan://5623be5f-c9da-4511-81a9-b4b39b16edae@103.173.255.234:443?security=tls#%F0%9F%87%BB%F0%9F%87%B3VN-103.173.255.234-3447
+trojan://5623be5f-c9da-4511-81a9-b4b39b16edae@103.195.236.24:443/?type=tcp&security=tls#%F0%9F%87%BB%F0%9F%87%B3VN-103.195.236.24-2333
+trojan://5623be5f-c9da-4511-81a9-b4b39b16edae@103.195.236.24:443?security=tls#%F0%9F%87%BB%F0%9F%87%B3VN-103.195.236.24-3178
+trojan://572e7789-76af-51c8-928b-e327d862f16c@190.93.247.152:80/?type=ws&host=Uk1.vless.site.&path=%2Fvless&security=tls&sni=Uk1.vless.site.#%40Hope_Net-join-us-on-Telegram
+trojan://578ade22-1e58-4c37-ce01-bfad51a72c62@104.17.147.22:8443/?type=grpc&security=tls&sni=13l1.diginoshops10.ir&alpn=h2%2Chttp%2F1.1&fp=chrome#%40Hope_Net-join-us-on-Telegram
+trojan://578ade22-1e58-4c37-ce01-bfad51a72c62@104.17.148.22:8443/?type=grpc&security=tls&sni=13l1.diginoshops10.ir&alpn=h2%2Chttp%2F1.1&fp=chrome#%40Hope_Net-join-us-on-Telegram
