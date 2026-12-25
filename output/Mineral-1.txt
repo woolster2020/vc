@@ -75,7 +75,6 @@ hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sec
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=mother-earth.fyi#@OutlineReleasedKey
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=mother-earth.fyi&insecure=0#@V2ray_Collector
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=mother-earth.fyi&security=tls#@V2ray_Collector
-hysteria2://917f4b0a-8b3b-404c-aa60-b47e83a33e8f@150.241.74.160:30443?sni=tll.nikomy.uk#@V2ray_Collector
 hysteria2://93cd9d9c-5cb8-4377-8604-0c366d424282@131.123.42.245:443?alpn=h3&fp=firefox&sni=bg.santexsaratov.com#@V2ray_Collector
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@ch.alderfield.apruxdomain.xyz:443?sni=ch.alderfield.apruxdomain.xyz&security=tls#@V2ray_Collector
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=fi.alderfield.apruxdomain.xyz#@V2ray_Collector
@@ -133,7 +132,6 @@ hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1&sec
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?sni=promo.betust.net&allow_insecure=1#@V2ray_Collector
 hysteria2://eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4@173.249.207.119:443?sni=cfg.summerleaf.me#@V2ray_Collector
 hysteria2://fa937345-6d3e-4ff4-8127-1a836987a0db@195.63.128.21:10444/?security=tls&sni=germany.cloudhouse1.ru#@OutlineReleasedKey
-hysteria2://fa937345-6d3e-4ff4-8127-1a836987a0db@195.63.128.21:10444?security=tls&sni=germany.cloudhouse1.ru#@V2ray_Collector
 hysteria2://fa937345-6d3e-4ff4-8127-1a836987a0db@195.63.138.212:15443?sni=cloudehouse24.ru#@V2ray_Collector
 hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@5.35.89.180:443?sni=5-35-89-180.sslip.io&fp=firefox#@OutlineReleasedKey
 hysteria2://fbc6b9d3-92fe-4937-9e73-5a9a75263a9c@152.234.218.196:443?sni=media.embrofree.org#@V2ray_Collector
@@ -224,7 +222,6 @@ trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@104.17.147.11:443/?type=ws&host=jobsca
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@139.84.231.142:443?allowInsecure=0&sni=explorecareerpathsandunlockprofessionalsuccesstoday.com#@OutlineReleasedKey
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@139.84.231.142:443?allowInsecure=1&sni=explorecareerpathsandunlockprofessionalsuccesstoday.com#@OutlineReleasedKey
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@139.84.231.142:443?security=tls&fp=chrome&sni=explorecareerpathsandunlockprofessionalsuccesstoday.com#@V2ray_Collector
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@139.84.231.142:443?security=tls&sni=explorecareerpathsandunlockprofessionalsuccesstoday.com&insecure=0&allowInsecure=0&type=tcp&headerType=none#@V2ray_Collector
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@139.84.231.142:443?sni=explorecareerpathsandunlockprofessionalsuccesstoday.com&peer=explorecareerpathsandunlockprofessionalsuccesstoday.com&security=tls#@OutlineReleasedKey
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@172.67.176.46:443/?type=ws&path=%2F6b777a91&security=tls&sni=jobscareerfortoday.com#%40Hope_Net-join-us-on-Telegram
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@208.69.78.208:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=resources.yourultimateprofessionalcareerhub.com#@V2ray_Collector
@@ -498,3 +495,6 @@ trojan://6aWFNbrFDs@need.uno:443/?type=tcp&security=tls#%40Hope_Net-join-us-on-T
 trojan://6b2iIoQyHcLr07x_kB81IfqBsvQ2G7mV@no.krypton.info.tr:967?security=reality&alpn=h3%2Ch2%2Chttp%2F1.1&pbk=y793ZSD-8V_3cvSZZOkPQznD0M-XS6PnW9TChOH4ak4&host=no.krypton.info.tr&headerType=none&fp=chrome&type=tcp&sni=cbc.ca&sid=32c65dd44fbb12ae#@meliproxyy
 trojan://6b7f37af-a853-4f01-a031-5fa4eca4f5bf@141.193.213.10:443/?type=ws&host=ads.ruangguru.com.cyylr.eu.cc&path=%2Fin-do&security=tls&sni=ads.ruangguru.com.cyylr.eu.cc#%40nekopingbot_7862
 trojan://6c0ed3fb-f0b0-5b53-a762-f8f8d832bdba@104.21.69.44:8443/?type=ws&path=trojan-ws%2F%3Fed%3D2048&security=tls&sni=vfarid.xcdi.woRkers.DeV
+trojan://6c0ed3fb-f0b0-5b53-a762-f8f8d832bdba@104.26.12.31:2053/?type=ws&host=vfarid.xcdi.wOrkERS.DeV&path=trojan-ws%2F%3Fed%3D2048&security=tls&sni=vfarid.xcdi.wOrkERS.DeV#%40Hope_Net-join-us-on-Telegram
+trojan://6c0ed3fb-f0b0-5b53-a762-f8f8d832bdba@172.67.204.84:8443/?type=ws&host=vfarid.xcdi.woRkers...&security=tls&sni=vfarid.xcdi.woRkers.DeV
+trojan://6c0ed3fb-f0b0-5b53-a762-f8f8d832bdba@172.67.66.177:2096/?type=ws&host=vfarid.xcdi.wORKeRS.dev&security=tls&sni=vfarid.xcdi.wORKeRS.dev#%40Hope_Net-join-us-on-Telegram
