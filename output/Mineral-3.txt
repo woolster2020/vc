@@ -1,3 +1,7 @@
+trojan://NISHIKUITAN111@104.17.36.79:443/?type=tcp&security=tls&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
+trojan://NISHIKUITAN111@104.17.46.120:443/?type=tcp&security=tls#%40Hope_Net-join-us-on-Telegram
+trojan://NISHIKUITAN111@104.17.47.199:443/?type=tcp&security=tls&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
+trojan://NISHIKUITAN111@104.17.72.73:443/?type=tcp&security=tls#%40Hope_Net-join-us-on-Telegram
 trojan://NISHIKUITAN111@104.17.85.90:443/?type=tcp&security=tls#%40Hope_Net-join-us-on-Telegram
 trojan://NISHIKUITAN111@104.17.88.219:443/?type=tcp&security=tls#%40Hope_Net-join-us-on-Telegram
 trojan://NISHIKUITAN111@104.17.9.34:443/?type=tcp&security=tls&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
@@ -494,7 +498,3 @@ trojan://UX82473651@185.14.47.138:443?sni=peaceful-lamprey.otter826.click&type=t
 trojan://UX82473651@45.135.228.80:443?allowInsecure=0&sni=faithful-lemming.otter826.click#@V2ray_Collector
 trojan://UX82473651@45.135.228.80:443?allowInsecure=1&sni=faithful-lemming.otter826.click&type=tcp#@OutlineReleasedKey
 trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click#@V2ray_Collector
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#@OutlineReleasedKey
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#@OutlineReleasedKey
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#@OutlineReleasedKey
-trojan://UX82473651@87.121.33.113:443?sni=glad-mallard.otter826.click&allowInsecure=1#@V2ray_Collector
