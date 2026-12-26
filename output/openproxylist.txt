@@ -1,7 +1,6 @@
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.114.120.13:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇬🇧[openproxylist.com] vless-GB
 vless://ced310d4-b55a-484a-a048-7d5151347c55@specialforces.asia:443?sni=m.zoom.us&alpn=h2&fp=chrome&security=tls#🇸🇬[openproxylist.com] vless-SG
-vless://74930c97-95d3-49f3-bec4-95537d57b44d@yjs5pg9hf929.dop16.com:443?sni=yjs5pg9hf929.dop16.com&flow=xtls-rprx-vision&fp=chrome&security=tls#🇩🇪[openproxylist.com] vless-DE
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1#🇩🇪[openproxylist.com] trojan-DE
-trojan://eadc39f6-48cf-4f35-b786-7d8606bb01a8@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#🇮🇹[openproxylist.com] trojan-IT
-vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?sni=aisplay.ais.co.th&type=ws&host=ds6fb3q8fg3nh.cloudfront.net&path=/put#🇹🇭[openproxylist.com] vless-TH
-vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?#🏳[openproxylist.com] vless-
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.204.147.25:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#🇩🇪[openproxylist.com] vless-DE
+vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#🇦🇪[openproxylist.com] vless-AE
+trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#🇲🇾[openproxylist.com] trojan-MY
+vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🇦🇪[openproxylist.com] vless-AE
