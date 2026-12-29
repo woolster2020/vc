@@ -1,3 +1,6 @@
+trojan://NISHIKUITAN111@104.18.189.129:443/?type=tcp&security=tls#%40Hope_Net-join-us-on-Telegram
+trojan://NISHIKUITAN111@104.18.19.56:443/?type=tcp&security=tls#%40Hope_Net-join-us-on-Telegram
+trojan://NISHIKUITAN111@104.18.198.40:443/?type=tcp&security=tls&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
 trojan://NISHIKUITAN111@104.18.202.154:443/?type=tcp&security=tls#%40Hope_Net-join-us-on-T...
 trojan://NISHIKUITAN111@104.18.210.86:443/?type=tcp&security=tls#%40Hope_Net-join-us-on-Telegram
 trojan://NISHIKUITAN111@104.18.216.13:443/?type=tcp&security=tls&allowInsecure=1#%40Hope_Net-join-us-on-Telegram
@@ -495,6 +498,3 @@ trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1&mux=1&secu
 trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1&sni=logical-kodiak.otter826.click&type=tcp#@V2ray_Collector
 trojan://UX82473651@logical-kodiak.otter826.click:443?mux=1&allowInsecure=1&sni=logical-kodiak.otter826.click#@OutlineReleasedKey
 trojan://UX82473651@logical-kodiak.otter826.click:443?type=tcp#@V2ray_Collector
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click#@OutlineReleasedKey
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click&type=tcp#@V2ray_Collector
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?mux=1&allowInsecure=1&sni=peaceful-lamprey.otter826.click#@V2ray_Collector

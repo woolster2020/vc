@@ -1,3 +1,6 @@
+trojan://ttfang@45.85.119.216:2096/?type=ws&path=%2FTelegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%F0%9F%8F%81RELAY-45.85.119.216-1044
+trojan://ttfang@46.202.30.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%F0%9F%8F%81RELAY-46.202.30.216-0632
+trojan://ttfang@46.254.92.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%F0%9F%8F%81RELAY-46.254.92.216-0633
 trojan://ttfang@46.254.93.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%F0%9F%8F%81RELAY-46.254.93.216-0634
 trojan://ttfang@5.10.214.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%F0%9F%8F%81RELAY-5.10.214.194-0573
 trojan://ttfang@5.10.214.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%F0%9F%8F%81RELAY-5.10.214.216-0574
@@ -250,9 +253,10 @@ vless://0132166f-e702-48ed-a9e7-b07af768faf8@92.243.75.251:8880/?type=ws&encrypt
 vless://0132166f-e702-48ed-a9e7-b07af768faf8@92.53.188.251:8880/?type=ws&encryption=none&flow=&host=cf.d3z.net&path=%2FTelegram%F0%9F%87%A8%F0%9F%87%B3%20%40WangCai2%20%2F%3Fed%3D2560fp%3Dchrome#%F0%9F%A6%9152%40oneclickvpnkeys
 vless://0132166f-e702-48ed-a9e7-b07af768faf8@92.53.189.251:8880/?type=ws&encryption=none&flow=&host=cf.d3z.net&path=%2FTelegram%20%40WangCai2%20#%F0%9F%AB%B698%40oneclickvpnkeys
 vless://0132166f-e702-48ed-a9e7-b07af768faf8@94.247.142.251:8880/?type=ws&encryption=none&flow=&host=cf.d3z.net&path=%2FTelegram%F0%9F%87%A8%F0%9F%87%B3%20%40WangCai2%20%2F%3Fed%3D2560fp%3Dchrome#28%F0%9F%8D%BF%40oneclickvpnkeys
+vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@81.2.237.88:8443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=arubcheck2.footballfantasyforum.com#@meliproxyy
 vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@arubcheck2.footballfantasyforum.com:8443?encryption=none&security=tls&sni=arubcheck2.footballfantasyforum.com&fp=chrome&alpn=h2%2Chttp%2F1.1&type=tcp&headerType=none#filembad-160
 vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@arubcheck2.footballfantasyforum.com:8443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=arubcheck2.footballfantasyforum.com#filembad-163
-vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@arubcheck2.footballfantasyforum.com:8443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=arubcheck2.footballfantasyforum.com#%E2%9C%85%40vmessprotocol
+vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@arubcheck2.footballfantasyforum.com:8443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=arubcheck2.footballfantasyforum.com#@meliproxyy
 vless://014f817e-b200-4e6f-bfda-2c1cbf05aa6a@185.143.232.201:80/?type=ws&encryption=none&flow=&path=%2F#%40Hope_Net-join-us-on-Telegram
 vless://016f56be-21ba-4c39-aa3d-2cc2c3ea9929@104.18.10.57:8880/?type=ws&encryption=none&flow=&host=r-one.lat&path=%2FeyJqdW5rIjoicXNuOHJDRXhEdyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0%3Fed%3D2560%3FTELEGRAM--KANAL--JKVPN--JKVPN--JKVPN--JKVPN--JKVPN--JKVPN#%40filembad
 vless://016f56be-21ba-4c39-aa3d-2cc2c3ea9929@188.114.97.132:8880/?type=ws&encryption=none&flow=&host=r-one.lat&path=%2FeyJqdW5rIjoicXNuOHJDRXhEdyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0%3Fed%3D2560%3FTELEGRAM--KANAL--JKVPN--JKVPN--JKVPN--JKVPN--JKVPN--JKVPN#Telegram%3A%40config_proxy
@@ -494,7 +498,3 @@ vless://06e4425e-a8cb-4b63-929f-2105604ab0a9@172.67.110.232:443/?type=ws&encrypt
 vless://06e4425e-a8cb-4b63-929f-2105604ab0a9@172.67.69.129:443/?type=ws&encryption=none&flow=#%40Hope_Net-join-us-on-Telegram
 vless://06e4425e-a8cb-4b63-929f-2105604ab0a9@185.133.35.26:443/?type=ws&encryption=none&flow=&host=vc.ylka.dpdns.org#%40Hope_Net-join-us-on-Telegram
 vless://06e4425e-a8cb-4b63-929f-2105604ab0a9@185.16.110.107:443/?type=ws&encryption=none&flow=&host=dse.bgm2024.us.kg&path=%2F%3Fed%3D2560&security=tls&sni=dse.bgm2024.us.kg#%40Hope_Net-join-us-on-Telegram
-vless://06e4425e-a8cb-4b63-929f-2105604ab0a9@192.0.54.137:443/?type=ws&encryption=none&flow=&host=in.youlingkais.filegear-sg.me&path=%2F%3Fed%3D2560&security=tls&sni=in.youlingkais.filegear-sg.me&packetEncoding=xudp#%F0%9F%95%8A%EF%B8%8F48%40oneclickvpnkeys
-vless://06e4425e-a8cb-4b63-929f-2105604ab0a9@192.9.139.160:443/?type=ws&encryption=none&flow=#%40Hope_Net-join-us-on-Telegram
-vless://06e4425e-a8cb-4b63-929f-2105604ab0a9@194.76.18.83:443/?type=ws&encryption=none&flow=&host=in.youlingkais.filegear-sg.me&path=%2F%3Fed%3D2560&security=tls&sni=in.youlingkais.filegear-sg.me&packetEncoding=xudp#%F0%9F%95%8A%EF%B8%8F31%40oneclickvpnkeys
-vless://06e4425e-a8cb-4b63-929f-2105604ab0a9@198.62.62.54:443/?type=ws&encryption=none&flow=&host=dse.bgm2024.us.kg&path=%2F%3Fed%3D2560&security=tls&sni=dse.bgm2024.us.kg#%40Hope_Net-join-us-on-Telegram
