@@ -94,6 +94,7 @@ hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@48.102.143.105:443?fp=firefox&s
 hysteria2://ac2079f1-483e-42f1-93ae-4bc05e2937cc@31.59.74.181:30443?sni=static60.klangdepot.bid#@V2ray_Collector
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@103.97.91.17:2443?security=tls&insecure=0&sni=la.freeguard.org#@OutlineReleasedKey
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@103.97.91.17:2443?sni=la.freeguard.org#@V2ray_Collector
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@195.128.101.253:2443?insecure=1&sni=ka2.freeguard.org#@V2ray_Collector
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@209.50.228.248:2443?security=tls&insecure=0&sni=ma2.freeguard.org#@V2ray_Collector
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@209.50.228.248:2443?sni=ma2.freeguard.org&insecure=1#@OutlineReleasedKey
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@23.82.99.162:2443?insecure=1&sni=dal3.freeguard.org#@OutlineReleasedKey
@@ -497,4 +498,3 @@ trojan://79314e99f0a473fe86efc7827942ad00@160.16.130.66:3093/?type=tcp&security=
 trojan://79314e99f0a473fe86efc7827942ad00@160.16.144.208:3145/?type=tcp&security=tls&sni=www.nintendogames.net#%F0%9F%87%AF%F0%9F%87%B5JP-160.16.144.208-1594
 trojan://79314e99f0a473fe86efc7827942ad00@160.16.150.76:1596/?type=tcp&security=tls&sni=www.nintendogames.net#%F0%9F%87%AF%F0%9F%87%B5JP-160.16.150.76-0976
 trojan://79314e99f0a473fe86efc7827942ad00@160.16.150.76:1596?security=tls&headerType=none&type=tcp&sni=www.nintendogames.net#Singapore%20Digital%20Ocean
-trojan://79314e99f0a473fe86efc7827942ad00@160.16.236.32:4054/?type=tcp&security=tls&sni=www.nintendogames.net#%F0%9F%87%AF%F0%9F%87%B5JP-160.16.236.32-1374

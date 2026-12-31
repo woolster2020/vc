@@ -54,7 +54,8 @@ https://gitea.com/woolster2020/vc/raw/branch/main/output/Mineral-28.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/OpenRay_DE.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/OpenRay_NL.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/OpenRay_SG.txt
-https://gitea.com/woolster2020/vc/raw/branch/main/output/OpenRay_UK.txt
+https://gitea.com/woolster2020/vc/raw/branch/main/output/OpenRay_UK-1.txt
+https://gitea.com/woolster2020/vc/raw/branch/main/output/OpenRay_UK-2.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/OpenRay_all-1.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/OpenRay_all-2.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/OpenRay_all-3.txt
@@ -70,7 +71,6 @@ https://gitea.com/woolster2020/vc/raw/branch/main/output/OpenRay_all-12.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/OpenRay_all-13.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/OpenRay_all-14.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/OpenRay_all-15.txt
-https://gitea.com/woolster2020/vc/raw/branch/main/output/OpenRay_all-16.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/Proxy-List_hysteria2.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/Proxy-List_trojan-1.txt
 https://gitea.com/woolster2020/vc/raw/branch/main/output/Proxy-List_trojan-2.txt
