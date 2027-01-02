@@ -139,6 +139,7 @@ socks5://123456:123456@8.217.0.62:1080/#57%F0%9F%AA%90%40oneclickvpnkeys
 socks5://123456:123456@8.217.1.173:1080/#58%F0%9F%AA%90%40oneclickvpnkeys
 socks5://123456:123456@8.217.89.51:1080/#6%F0%9F%AA%90%40oneclickvpnkeys
 socks5://123456:123456@8.217.93.42:1080/#60%F0%9F%AA%90%40oneclickvpnkeys
+socks5://127.0.0.1:1080/#Freenetvt%20
 socks5://134.122.1.61:11679/#%F0%9F%A7%A621%40oneclickvpnkeys
 socks5://142.248.80.110:1080/#%F0%9F%A7%A625%40oneclickvpnkeys
 socks5://144.91.111.48:1088/#%F0%9F%A7%A64%40oneclickvpnkeys
@@ -497,4 +498,3 @@ trojan://79314e99f0a473fe86efc7827942ad00@160.16.70.180:1331?security=tls&header
 trojan://79314e99f0a473fe86efc7827942ad00@160.16.72.33:3093/?type=tcp&security=tls&sni=www.nintendogames.net#%F0%9F%87%AF%F0%9F%87%B5JP-160.16.72.33-0800
 trojan://79314e99f0a473fe86efc7827942ad00@160.16.81.84:4054/?type=tcp&security=tls&sni=www.nintendogames.net#%F0%9F%87%AF%F0%9F%87%B5JP-160.16.81.84-1503
 trojan://7ac49a893e0bd10c@60.249.3.226:3389/?type=tcp&security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.226-2534
-trojan://7ac49a893e0bd10c@60.249.3.227:3389/?type=tcp&security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.227-2406
