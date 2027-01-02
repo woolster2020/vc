@@ -45,8 +45,8 @@ hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolf
 hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com&fp=firefox#@V2ray_Collector
 hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com&path=%2f#@OutlineReleasedKey
 hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?security=tls&obfs=salamander&alpn=h3&obfs-password=eqzkfwjlso4xl4dn&insecure=0&sni=dl.shayanshopsoftnew.ir#@meliproxyy
+hysteria2://5msde2j7ysoafgee@matchmaking.metsima.com:52029?alpn=h3&fp=chrome&obfs=salamander&obfs-password=5wlcn3lho0wm4vvo&security=tls&sni=matchmaking.metsima.com#@meliproxyy
 hysteria2://5wnfo81jw35128k0@31.76.27.151:48295?security=tls&obfs=salamander&obfs-password=141bykif4148rtll&insecure=0&sni=31.76.27.151#@meliproxyy
-hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@89.37.192.54:443?sni=ro-87-58-205-146.sslip.io#@V2ray_Collector
 hysteria2://6ac6d17d-040c-4fab-940e-8f5d72c3fed6@135.126.21.107:443?headerType=none&encryption=none&sni=de2-balance.rezproffx.ru#@V2ray_Collector
 hysteria2://6ddb6a68-d5f5-ca30-3943-cf0c9876d50c@c4f4c444-tmkao0-tnnrly-g43g.sg7.hyhuawei.com:443?insecure=1&sni=c4f4c444-tmkao0-tnnrly-g43g.sg7.hyhuawei.com#@V2ray_Collector
 hysteria2://7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8@48.102.229.114:443/?sni=der.substituteme.space#@OutlineReleasedKey
@@ -63,7 +63,6 @@ hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?sni=mother
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?sni=mother-earth.fyi&auth=900c8c92-1979-4c7c-8f2f-63e87d53d8fe#@V2ray_Collector
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?sni=mother-earth.fyi&insecure=0#@V2ray_Collector
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?alpn=h3&insecure=1&security=tls&sni=mother-earth.fyi#@OutlineReleasedKey
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?insecure=1&alpn=h3&sni=mother-earth.fyi#@V2ray_Collector
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=mother-earth.fyi&insecure=0#@V2ray_Collector
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=mother-earth.fyi&security=tls#@V2ray_Collector
 hysteria2://93cd9d9c-5cb8-4377-8604-0c366d424282@131.123.42.245:443?alpn=h3&fp=firefox&sni=bg.santexsaratov.com#@V2ray_Collector
@@ -75,7 +74,6 @@ hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.bl
 hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@212.34.137.105:443?insecure=0&sni=shorts.blog-forme.ru&obfs=&obfs-password=#@V2ray_Collector
 hysteria2://9f1c560b-441f-40a4-a5fd-14b81b53838e@72.5.43.195:443?insecure=1&sni=buch-3.turbo-tunnel.com#@OutlineReleasedKey
 hysteria2://9f1c560b-441f-40a4-a5fd-14b81b53838e@72.5.43.195:443?sni=buch-3.turbo-tunnel.com#@V2ray_Collector
-hysteria2://Cqx5aT9Zux@185.200.199.179:54706?insecure=1#@OutlineReleasedKey
 hysteria2://FuxeHy2_2026Pass@38.207.136.9:443?insecure=1&sni=jp.fuxe-source.top#@OutlineReleasedKey
 hysteria2://FuxeHy2_2026Pass@38.207.136.9:443?sni=jp.fuxe-source.top#@V2ray_Collector
 hysteria2://FuxeHy2_2026Pass@oracle.fuxe-source.top:443?sni=oracle.fuxe-source.top#@V2ray_Collector
@@ -87,7 +85,6 @@ hysteria2://PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4@48.102.130.17:443?sni=de
 hysteria2://Vpndanger%3A23b850500c194c26209ceaf45b697527@45.38.19.76:443?security=tls&obfs=salamander&obfs-password=4c4140ccb4e89dafc64f531869838f1c&insecure=1&pinSHA256=78FC93B57087F5CC23822A9384767C3D9A23AD70EEDAD79151EC17E927D259BA&allowInsecure=1&sni=dl.google.com#@meliproxyy
 hysteria2://ZdckBHkteo9SFxcbcz7dVPw1@sync.lvregina.top:34433?sni=sync.lvregina.top&insecure=1#@OutlineReleasedKey
 hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@48.102.143.105:443?fp=firefox&sni=se-reserv.alderfield.apruxdomain.xyz#@V2ray_Collector
-hysteria2://ac2079f1-483e-42f1-93ae-4bc05e2937cc@31.59.74.181:30443?sni=static60.klangdepot.bid#@V2ray_Collector
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@103.97.91.17:2443?security=tls&insecure=0&sni=la.freeguard.org#@OutlineReleasedKey
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@103.97.91.17:2443?sni=la.freeguard.org#@V2ray_Collector
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@195.128.101.253:2443?insecure=1&sni=ka2.freeguard.org#@V2ray_Collector
@@ -489,7 +486,6 @@ trojan://76d630f2af6619c4a5de0ef953df3c6a@160.16.242.183:1331/?type=tcp&security
 trojan://76d630f2af6619c4a5de0ef953df3c6a@160.16.89.176:4054/?type=tcp&security=tls&sni=www.nintendogames.net#%F0%9F%87%AF%F0%9F%87%B5JP-160.16.89.176-0377
 trojan://76d630f2af6619c4a5de0ef953df3c6a@202.181.103.246:2760/?type=tcp&security=tls&sni=www.nintendogames.net#%F0%9F%87%AF%F0%9F%87%B5JP-202.181.103.246-0980
 trojan://7778e684-f435-4166-bf9e-0256cb28bf10@15.197.162.184:443/?type=tcp&security=tls&sni=download2hkt.windowsupdate.lol#%40Hope_Net-join-us-on-Telegram
-trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?security=tls&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&type=ws&path=/tr/xgIpW572ghv1vWk0aW9?ed=2560&Host=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id#filembad-162
 trojan://79314e99f0a473fe86efc7827942ad00@160.16.124.55:4054/?type=tcp&security=tls&sni=www.nintendogames.net#%F0%9F%87%AF%F0%9F%87%B5JP-160.16.124.55-1283
 trojan://79314e99f0a473fe86efc7827942ad00@160.16.130.66:3093/?type=tcp&security=tls&sni=www.nintendogames.net#%F0%9F%87%AF%F0%9F%87%B5JP-160.16.130.66-0990
 trojan://79314e99f0a473fe86efc7827942ad00@160.16.144.208:3145/?type=tcp&security=tls&sni=www.nintendogames.net#%F0%9F%87%AF%F0%9F%87%B5JP-160.16.144.208-1594
@@ -498,3 +494,7 @@ trojan://79314e99f0a473fe86efc7827942ad00@160.16.150.76:1596?security=tls&header
 trojan://79314e99f0a473fe86efc7827942ad00@160.16.236.32:4054/?type=tcp&security=tls&sni=www.nintendogames.net#%F0%9F%87%AF%F0%9F%87%B5JP-160.16.236.32-1374
 trojan://79314e99f0a473fe86efc7827942ad00@160.16.63.16:4054/?type=tcp&security=tls&sni=www.nintendogames.net#%F0%9F%87%AF%F0%9F%87%B5JP-160.16.63.16-1702
 trojan://79314e99f0a473fe86efc7827942ad00@160.16.70.180:1331?security=tls&headerType=none&type=tcp&sni=www.nintendogames.net#Japan%20NTT%20PC%20Conmunications
+trojan://79314e99f0a473fe86efc7827942ad00@160.16.72.33:3093/?type=tcp&security=tls&sni=www.nintendogames.net#%F0%9F%87%AF%F0%9F%87%B5JP-160.16.72.33-0800
+trojan://79314e99f0a473fe86efc7827942ad00@160.16.81.84:4054/?type=tcp&security=tls&sni=www.nintendogames.net#%F0%9F%87%AF%F0%9F%87%B5JP-160.16.81.84-1503
+trojan://7ac49a893e0bd10c@60.249.3.226:3389/?type=tcp&security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.226-2534
+trojan://7ac49a893e0bd10c@60.249.3.227:3389/?type=tcp&security=tls#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.227-2406
